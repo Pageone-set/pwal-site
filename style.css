@@ -1,0 +1,12 @@
+:root{--canvas:#F6F4F1;--surface:#fff;--ink:#2C2C2C;--ink2:#5E5850;--line:#E4DED2;--accent:#F95C4B;--link:#B8321F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 72px}
+.logo{font-weight:800;font-size:32px;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+h1{font-size:28px;line-height:1.25;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 8px}
+p,li{color:var(--ink2)}
+a{color:var(--link)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:24px}
+footer{margin-top:48px;font-size:14px;color:var(--ink2)}

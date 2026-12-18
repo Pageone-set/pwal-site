@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan privasi — pwal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <a class="logo" href="./" style="text-decoration:none;color:inherit">p<span>.</span>wal</a>
+  <h1>Kebijakan privasi</h1>
+  <p>Berlaku sejak 18 Desember 2026.</p>
+
+  <h2>Ringkasnya</h2>
+  <p>pwal tidak punya server. Data keuanganmu disimpan di HP-mu, dan hanya keluar dari HP ke Google Drive
+  milikmu sendiri dalam bentuk terenkripsi, atau saat kamu sendiri mengekspor dan membagikan file.
+  Tidak ada iklan, analitik, atau pelacak.</p>
+
+  <h2>Data yang disimpan di perangkat</h2>
+  <ul>
+    <li>Akun, saldo, transaksi, kategori, anggaran, tujuan, tagihan, utang, dan investasi yang kamu catat.</li>
+    <li>Foto struk yang kamu ambil, dikompresi dan tanpa metadata lokasi (EXIF/GPS dibuang).</li>
+    <li>Teks notifikasi transaksi dari aplikasi bank/e-wallet yang ada di daftar izin aplikasi. Notifikasi
+      dari aplikasi lain dibuang dan tidak pernah disimpan.</li>
+  </ul>
+
+  <h2>Google Drive</h2>
+  <p>Jika kamu mengaktifkan cadangan, pwal meminta izin Google <code>drive.appdata</code>. Izin ini hanya
+  memberi akses ke folder tersembunyi khusus pwal di Drive-mu; pwal tidak bisa melihat file Drive lain.
+  Cadangan dienkripsi di HP (AES-256-GCM) dengan kunci dari passphrase-mu sebelum diunggah. Passphrase
+  tidak pernah dikirim ke mana pun.</p>
+  <p>Penggunaan informasi yang diterima dari Google API oleh pwal mengikuti
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  termasuk persyaratan Limited Use. Data tersebut hanya dipakai untuk menyimpan dan memulihkan cadangan
+  milikmu, tidak dibagikan ke pihak lain, dan tidak dipakai untuk iklan.</p>
+
+  <h2>Email</h2>
+  <p>Aplikasi tidak mengakses Gmail. Fitur email bank (opsional) memakai Google Apps Script yang kamu pasang
+  sendiri di akun Google-mu; pwal hanya mengambil daftar transaksi yang sudah disiapkan script tersebut.</p>
+
+  <h2>Menghapus data</h2>
+  <ul>
+    <li>Data di HP: hapus data aplikasi atau uninstall pwal.</li>
+    <li>Cadangan di Drive: di Google Drive buka <b>Setelan → Kelola aplikasi → pwal → Hapus data aplikasi tersembunyi</b>,
+      atau putuskan sambungan di pwal lalu cabut akses di <a href="https://myaccount.google.com/permissions">akun Google</a>.</li>
+  </ul>
+
+  <h2>Kontak</h2>
+  <p>pwal adalah proyek pribadi. Pertanyaan dapat dikirim ke email dukungan yang tertera di layar izin Google.</p>
+  <footer><a href="./">Beranda</a></footer>
+</main>
+</body>
+</html>
